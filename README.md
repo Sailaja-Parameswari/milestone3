@@ -4,7 +4,7 @@ A deep-learning web application that classifies an image as a **real photograph*
 
 Upload any image in the browser and get a Real / AI verdict with a confidence score — running entirely on CPU, no GPU required.
 
-![Result screen](milestone3/docs/screenshots/02_result.jpg)
+
 
 ---
 
