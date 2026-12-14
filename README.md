@@ -10,12 +10,12 @@ Upload any image in the browser and get a Real / AI verdict with a confidence sc
 
 ## Features
 
-- 🧠 **Fine-tuned EfficientNet-B0** (transfer learning from ImageNet) for real-vs-AI classification
-- 🌐 **Flask web interface** — upload an image, get an instant prediction with a confidence bar
-- ⚡ **CPU inference** in ~55 ms per image; the model loads once at startup
-- 🛡️ **Robust input handling** — rejects wrong file types, empty and corrupt files with friendly messages
-- 🔍 **Honest by design** — every result shows a clear statement that the model can be wrong and is not a forensic tool
-- ✅ **Parity-checked** — the deployed app reproduces the training pipeline's probabilities
+-  **Fine-tuned EfficientNet-B0** (transfer learning from ImageNet) for real-vs-AI classification
+-  **Flask web interface** — upload an image, get an instant prediction with a confidence bar
+-  **CPU inference** in ~55 ms per image; the model loads once at startup
+-  **Robust input handling** — rejects wrong file types, empty and corrupt files with friendly messages
+-  **Honest by design** — every result shows a clear statement that the model can be wrong and is not a forensic tool
+-  **Parity-checked** — the deployed app reproduces the training pipeline's probabilities
 
 ---
 
